@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contattami - Giovanni Migliorisi</title>
+  <meta name="description" content="Scrivi a Giovanni Migliorisi per organizzare un evento corporate, luxury o sportivo.">
+  <meta name="author" content="Giovanni Migliorisi">
+  <link rel="canonical" href="https://giovannimigliorisi1996-sudo.github.io/sito-personale/contatti.html">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Giovanni Migliorisi - Event Manager">
+  <meta property="og:title" content="Contattami - Giovanni Migliorisi">
+  <meta property="og:description" content="Scrivi a Giovanni Migliorisi per organizzare un evento corporate, luxury o sportivo.">
+  <meta property="og:url" content="https://giovannimigliorisi1996-sudo.github.io/sito-personale/contatti.html">
+  <meta property="og:image" content="https://giovannimigliorisi1996-sudo.github.io/sito-personale/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Favicon -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <!-- Bootstrap 5.3 (ospitato nel sito) e foglio di stile compilato da Sass -->
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-md navbar-dark menu-principale" aria-label="Menu principale">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="img/favicon.svg" alt="" width="34" height="34">Giovanni Migliorisi</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Apri il menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contatti.html">Contattami</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="intestazione-pagina">
+      <div class="container">
+        <h1>Contattami</h1>
+        <p>Hai un evento in programma? Scrivimi su LinkedIn: ti rispondo entro due giorni lavorativi.</p>
+      </div>
+    </section>
+
+    <section class="sezione">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-lg-4">
+            <h2 class="titolo-sezione">Per chi lavoro</h2>
+            <p>Agenzie MICE e DMC che cercano un event manager senior per un progetto o una stagione, uffici eventi aziendali, organizzatori di eventi sportivi.</p>
+            <p>Il modo più rapido per contattarmi è un messaggio su LinkedIn.</p>
+            <p><a href="https://www.linkedin.com/in/giovanni-migliorisi-238596b1" target="_blank" rel="noopener" class="btn btn-accento">Scrivimi su LinkedIn</a></p>
+          </div>
+          <div class="col-lg-8">
+            <form class="modulo" action="grazie.html" method="get">
+              <p class="mb-4"><strong>Modulo dimostrativo:</strong> fa parte del progetto del corso e per ora non mi invia i dati. Per una richiesta vera usa LinkedIn.</p>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nome" class="form-label">Nome e cognome *</label>
+                  <input type="text" class="form-control" id="nome" name="nome" autocomplete="name" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email *</label>
+                  <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="azienda" class="form-label">Azienda</label>
+                  <input type="text" class="form-control" id="azienda" name="azienda" autocomplete="organization">
+                </div>
+                <div class="col-md-6">
+                  <label for="tipo" class="form-label">Tipo di richiesta *</label>
+                  <select class="form-select" id="tipo" name="tipo" required>
+                    <option value="">Scegli...</option>
+                    <option value="evento">Organizzazione di un evento</option>
+                    <option value="collaborazione">Collaborazione con agenzia o DMC</option>
+                    <option value="sport">Evento o viaggio sportivo</option>
+                    <option value="altro">Altro</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label for="data" class="form-label">Data indicativa dell'evento</label>
+                  <input type="date" class="form-control" id="data" name="data">
+                </div>
+                <div class="col-md-6">
+                  <label for="partecipanti" class="form-label">Numero di partecipanti</label>
+                  <input type="number" class="form-control" id="partecipanti" name="partecipanti" min="1" max="5000">
+                </div>
+                <div class="col-12">
+                  <label for="messaggio" class="form-label">Messaggio *</label>
+                  <textarea class="form-control" id="messaggio" name="messaggio" rows="5" required></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="privacy" name="privacy" required>
+                    <label class="form-check-label" for="privacy">Ho capito che il modulo è dimostrativo e che i dati inseriti non vengono inviati a Giovanni. *</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-accento">Prova il modulo</button>
+                  <p class="small text-muted mt-2 mb-0">I campi con * sono obbligatori.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pie-pagina">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+      <p class="mb-0">Giovanni Migliorisi - Event Manager freelance, Milano</p>
+      <ul class="social">
+        <li><a href="https://www.linkedin.com/in/giovanni-migliorisi-238596b1" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/giovannimigliorisi1996-sudo" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="contatti.html">Scrivimi</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+</body>
+</html>
