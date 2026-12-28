@@ -1,0 +1,18 @@
+@use "variabili" as *;
+
+// Media query mobile first
+@mixin da($larghezza) {
+  @media (min-width: $larghezza) { @content; }
+}
+
+// Transizione standard per hover
+@mixin transizione($proprieta: all) {
+  transition: $proprieta 0.25s ease-in-out;
+}
+
+// Scheda con angoli arrotondati e ombra
+@mixin scheda {
+  background: $bianco;
+  border-radius: $raggio;
+  box-shadow: $ombra;
+}

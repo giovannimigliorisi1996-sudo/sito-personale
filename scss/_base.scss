@@ -1,0 +1,44 @@
+@use "variabili" as *;
+@use "mixin" as *;
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: $font-base;
+  background: $fondo;
+  color: $inchiostro;
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-weight: 700; line-height: 1.2; }
+
+a {
+  color: $blu;
+  @include transizione(color);
+  &:hover, &:focus { color: $accento-scuro; }
+}
+
+img { max-width: 100%; height: auto; }
+
+.sezione { padding: 4rem 0; }
+
+.titolo-sezione {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin-bottom: 1.5rem;
+  &::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 4px;
+    margin-top: 0.6rem;
+    background: $accento;
+    border-radius: 2px;
+  }
+}
+
+// Evidenziazione dei testi da completare prima della pubblicazione
+.da-completare {
+  background: #fff3a6;
+  padding: 0 0.25rem;
+  border-radius: 3px;
+}

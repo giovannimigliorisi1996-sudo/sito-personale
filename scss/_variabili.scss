@@ -1,0 +1,17 @@
+// Palette e misure del sito (stessa palette delle mie presentazioni)
+$fondo: #f1f3ef;
+$inchiostro: #152a24;
+$accento: #eb6834;         // solo decorazioni (linee, bordi)
+$accento-scuro: #bf4513;   // pulsanti e testo su fondo chiaro (contrasto >= 4,5:1)
+$accento-chiaro: #f28a5f;  // testo su fondo scuro (contrasto >= 4,5:1)
+$blu: #1f62b5;             // link e etichette (contrasto >= 4,5:1)
+$bianco: #ffffff;
+$grigio: #5b6b65;
+
+$font-base: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$raggio: 14px;
+$ombra: 0 8px 24px rgba(21, 42, 36, 0.10);
+
+// Breakpoint coerenti con Bootstrap 5
+$bp-md: 768px;
+$bp-lg: 992px;

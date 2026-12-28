@@ -1,0 +1,85 @@
+@use "sass:color";
+@use "variabili" as *;
+@use "mixin" as *;
+
+// Menu sticky (classe sticky-top di Bootstrap + stile proprio)
+.menu-principale {
+  background: rgba($inchiostro, 0.96);
+  .navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 700;
+    color: $bianco;
+    img { width: 34px; height: 34px; }
+  }
+  .nav-link {
+    color: rgba($bianco, 0.85);
+    @include transizione(color);
+    &:hover, &:focus, &.active { color: $accento-chiaro; }
+  }
+}
+
+// Pulsante principale
+.btn-accento {
+  background: $accento-scuro;
+  color: $bianco;
+  border: none;
+  border-radius: 999px;
+  padding: 0.75rem 1.6rem;
+  font-weight: 600;
+  @include transizione(transform);
+  &:hover, &:focus {
+    background: color.adjust($accento-scuro, $lightness: -8%);
+    color: $bianco;
+    transform: translateY(-3px);
+  }
+}
+
+.btn-contorno {
+  border: 2px solid $bianco;
+  color: $bianco;
+  border-radius: 999px;
+  padding: 0.65rem 1.5rem;
+  font-weight: 600;
+  @include transizione(background-color);
+  &:hover, &:focus { background: $bianco; color: $inchiostro; }
+}
+
+// Schede (progetti, competenze, esperienze)
+.scheda {
+  @include scheda;
+  padding: 1.5rem;
+  @include transizione(transform);
+  &:hover { transform: translateY(-4px); }
+  h3 { font-size: 1.15rem; margin: 1rem 0 0.5rem; }
+  p { color: $grigio; margin: 0; }
+  img { border-radius: calc(#{$raggio} - 4px); width: 100%; }
+}
+
+.etichetta {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: $blu;
+  background: rgba($blu, 0.10);
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  margin: 0 0.3rem 0.3rem 0;
+}
+
+// Pie' di pagina
+.pie-pagina {
+  background: $inchiostro;
+  color: rgba($bianco, 0.8);
+  padding: 2.5rem 0;
+  a { color: $bianco; text-decoration: none; &:hover { color: $accento-chiaro; } }
+  .social {
+    display: flex;
+    gap: 1.2rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+  }
+}

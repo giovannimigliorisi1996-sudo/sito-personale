@@ -1,0 +1,115 @@
+@use "sass:color";
+@use "variabili" as *;
+@use "mixin" as *;
+
+// HOME: hero
+.hero {
+  background: linear-gradient(135deg, $inchiostro 0%, #153c6c 100%);
+  color: $bianco;
+  padding: 4rem 0 3rem;
+  @include da($bp-lg) { padding: 6rem 0 5rem; }
+  h1 { font-size: clamp(2rem, 5vw, 3.4rem); }
+  .ruolo { color: $accento-chiaro; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+  .foto {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 6px solid rgba($bianco, 0.15);
+    object-fit: cover;
+    @include da($bp-lg) { width: 300px; height: 300px; }
+  }
+}
+
+// HOME: numeri chiave in CSS Grid
+.numeri {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  @include da($bp-md) { grid-template-columns: repeat(4, 1fr); }
+  .numero {
+    @include scheda;
+    padding: 1.4rem 1rem;
+    text-align: center;
+    strong { display: block; font-size: 2rem; color: $accento-scuro; }
+    span { color: $grigio; font-size: 0.95rem; }
+  }
+}
+
+// HOME: metodo di lavoro in Flexbox
+.metodo {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  counter-reset: passo;
+  @include da($bp-md) { flex-direction: row; }
+  .passo {
+    flex: 1;
+    @include scheda;
+    padding: 1.4rem;
+    border-top: 4px solid $accento;
+    counter-increment: passo;
+    &::before {
+      content: "0" counter(passo);
+      display: block;
+      font-weight: 800;
+      font-size: 1.4rem;
+      color: $blu;
+    }
+  }
+}
+
+// CV: linea del tempo
+.linea-tempo {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-left: 3px solid rgba($accento, 0.5);
+  li {
+    position: relative;
+    padding: 0 0 2rem 1.6rem;
+    &::before {
+      content: "";
+      position: absolute;
+      left: -10px;
+      top: 0.35rem;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: $accento;
+      border: 3px solid $fondo;
+    }
+  }
+  .periodo { font-size: 0.9rem; color: $grigio; font-weight: 600; }
+  h3 { font-size: 1.15rem; margin: 0.2rem 0; }
+}
+
+.lingue {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+// CONTATTI: modulo
+.modulo {
+  @include scheda;
+  padding: 1.5rem;
+  @include da($bp-md) { padding: 2.5rem; }
+  .form-control, .form-select {
+    border-radius: 10px;
+    &:focus { border-color: $blu; box-shadow: 0 0 0 0.2rem rgba($blu, 0.2); }
+  }
+}
+
+.intestazione-pagina {
+  background: $inchiostro;
+  color: $bianco;
+  padding: 3rem 0 2.5rem;
+  h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
+  p { color: rgba($bianco, 0.8); margin: 0; }
+}
+
+// Stampa del CV: niente menu e pie' di pagina
+@media print {
+  .menu-principale, .pie-pagina, .no-stampa { display: none !important; }
+  body { background: $bianco; }
+}
